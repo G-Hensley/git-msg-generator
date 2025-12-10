@@ -1,0 +1,16 @@
+{
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-20250514",
+  "suggestionsCount": 3,
+  "includeBody": true,
+  "subjectMaxLength": 72,
+  "bodyMaxLength": 500,
+  "autoCommit": false,
+  "customScopes": [
+    "api",
+    "web",
+    "core",
+    "auth",
+    "docs"
+  ]
+}
