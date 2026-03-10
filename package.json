@@ -50,7 +50,7 @@
     "inquirer": "^9.2.23",
     "openai": "^4.55.0",
     "ora": "^8.0.1",
-    "simple-git": "^3.25.0"
+    "simple-git": "^3.32.3"
   },
   "devDependencies": {
     "@types/inquirer": "^9.0.7",
